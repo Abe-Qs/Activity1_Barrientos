@@ -1,0 +1,8 @@
+Password =  "user123"
+userPassword = input("Enter Password: ")
+
+if userPassword == Password:
+    print("Logged in.")
+
+else:
+    print("Access denied.")
